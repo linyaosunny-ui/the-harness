@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+
+- Failed autonomous wakes no longer bypass the cooldown and retry guard when an error has an empty message.
+
 ## 0.4.0
 
 - When the host restarts while waiting for an approval, the chat shows the request as cancelled and removes its answer buttons. The host also drops the obsolete approval reminder from the events it replays.
